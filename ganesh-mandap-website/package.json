@@ -1,0 +1,13 @@
+{
+  "name": "ganesh-mandap-website",
+  "version": "1.0.0",
+  "description": "Devotional Ganesh Mandap website with Node.js backend and SQLite database.",
+  "main": "server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5.0"
+  }
+}

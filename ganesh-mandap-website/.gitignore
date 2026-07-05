@@ -1,0 +1,7 @@
+data/*.sqlite
+server.log
+server.err.log
+server-live.log
+server-live.err.log
+public/uploads/*
+!public/uploads/.gitkeep

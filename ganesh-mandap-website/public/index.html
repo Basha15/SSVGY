@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sri Siddi Vinayaka Youth Association</title>
+  <meta name="description"
+    content="Sri Siddi Vinayaka Youth Association event page with updates, members, location and gallery.">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+
+<body>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="Sri Ganesh Mandap home">
+      <img class="brand-logo" src="/assets/logo.png" alt="Sri Siddi Vinayaka Youth Association logo"><span>Sri Siddi
+        Vinayaka Youth Association</span>
+    </a>
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="#events">Events</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#members">Members</a>
+      <a href="#about">Location</a>
+      <button class="header-action" id="notifyToggle" type="button">Notify</button>
+      <button class="header-action" id="themeToggle" type="button">Dark</button>
+      <button class="header-action audio-toggle" id="audioToggle" type="button">Play Mantra</button>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <img src="/assets/ganesh-hero-real.jpeg" alt="Sri Ganesh Mandap decoration" class="hero-bg">
+      <div class="hero-content">
+        <p class="eyebrow">DARSHAN - POOJA - CELEBRATION</p>
+        <h1 id="mandapName">Sri Siddi Vinayaka Youth Association</h1>
+        <p class="hero-copy">Celebrate Ganesh Chaturthi with daily darshan, pooja updates, annaprasadam details and
+          gallery memories.</p>
+      </div>
+
+      <form class="event-search" aria-label="Event details">
+        <label>
+          <span>LOCATION</span>
+          <strong id="address">Search by area</strong>
+        </label>
+        <label>
+          <span>PRICE</span>
+          <strong>Free</strong>
+        </label>
+        <label>
+          <span>DATE</span>
+          <strong id="eventDate">Will be announced</strong>
+        </label>
+        <label>
+          <span>TYPE</span>
+          <strong>Festival event</strong>
+        </label>
+        <a class="event-submit" href="#events">View Event</a>
+      </form>
+
+      <div class="countdown-bar" aria-label="Ganesh Utsav countdown">
+        <span><b id="days">00</b>Days</span>
+        <span><b id="hours">00</b>Hours</span>
+        <span><b id="minutes">00</b>Minutes</span>
+        <span><b id="seconds">00</b>Seconds</span>
+      </div>
+    </section>
+
+    <section id="events" class="section">
+      <div class="section-head">
+        <p class="section-kicker">HOT RIGHT NOW</p>
+        <h2>Ganesh Chaturthi Event</h2>
+      </div>
+      <div class="event-grid">
+        <article class="event-card featured-card">
+          <img src="/assets/gallery/ganesh-2025-main.jpeg" alt="Ganesh 2025 main darshan">
+          <div>
+            <p class="card-label">Featured Event</p>
+            <h3>Daily Darshan & Pooja</h3>
+            <p>Free darshan, peaceful pooja and community celebrations. Timings will be updated here.</p>
+          </div>
+        </article>
+        <article class="event-card">
+          <p class="card-label">Food</p>
+          <h3>Annaprasadam</h3>
+          <p>Will be announced soon</p>
+        </article>
+        <article class="event-card">
+          <p class="card-label">Procession</p>
+          <h3>Visarjan</h3>
+          <p>Will be announced soon</p>
+        </article>
+      </div>
+    </section>
+
+    <section id="announcements" class="section muted-section">
+      <div class="section-head">
+        <p class="section-kicker">UPDATES</p>
+        <h2>Announcements</h2>
+      </div>
+      <div class="announcement-grid" id="announcementsList"></div>
+    </section>
+
+    <section id="gallery" class="section">
+      <div class="section-head">
+        <p class="section-kicker">MEMORIES</p>
+        <h2>Gallery</h2>
+      </div>
+      <div class="tabs" id="galleryTabs"></div>
+      <div class="gallery-grid" id="galleryGrid"></div>
+    </section>
+
+    <section id="members" class="section muted-section">
+      <div class="section-head">
+        <p class="section-kicker">TEAM</p>
+        <h2>Members & Leaders</h2>
+      </div>
+      <h3>Leaders</h3>
+      <div class="people-grid" id="leadersList"></div>
+      <h3>Group Members</h3>
+      <div class="people-grid" id="membersList"></div>
+    </section>
+
+    <section id="about" class="section two-col">
+      <div>
+        <div class="section-head">
+          <p class="section-kicker">LOCATION</p>
+          <h2>About Our Utsav</h2>
+        </div>
+        <p id="aboutText" class="lead-text"></p>
+        <div class="contact-box">
+          <p><strong>Phone:</strong> <a id="phone" href="#"></a></p>
+        </div>
+      </div>
+      <div class="map-wrap">
+        <iframe id="mapFrame" title="Utsav location map" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade"></iframe>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <strong>Sri Siddi Vinayaka Youth Association</strong>
+    <span>Ganapathi Bappa Morya</span>
+  </footer>
+
+  <audio id="mantraAudio" loop>
+    <source src="https://cdn.pixabay.com/download/audio/2022/03/15/audio_0cf01046e2.mp3?filename=om-chanting-108021.mp3"
+      type="audio/mpeg">
+  </audio>
+  <script src="/app.js"></script>
+</body>
+
+</html>
